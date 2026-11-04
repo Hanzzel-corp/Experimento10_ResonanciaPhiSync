@@ -57,7 +57,7 @@ El atractor de Lorenz modulado por la secuencia Fibonacci revela una **espiral d
 
 # 🌀 Experimento 10·bis — Resonancia del Caos φ-Sync
 **Autor:** Hanzzel Corp ∑Δ9  
-**Proyecto:** Linealización Universal de Flujos No Lineales  
+**Proyecto:** Exploración de modulación de flujos no lineales  
 **Framework:** NCT / CQ — Sistema Cuaternario  
 
 ---
@@ -119,7 +119,7 @@ La animación permite inspeccionar visualmente las trayectorias; la estabilidad 
 ---
 
 ## 🧩 Conclusión
-Este experimento visualiza cómo la información puede **auto-organizarse** dentro de sistemas no lineales cuando vibra en resonancia universal.  
+Este experimento visualiza la respuesta de un sistema no lineal a una modulación definida por parámetros explícitos. La interpretación en términos de autoorganización informacional permanece como hipótesis y no implica una resonancia universal.  
 El flujo modulado permite comparar dos trayectorias bajo parámetros explícitos. Las interpretaciones sobre información o autoorganización permanecen como hipótesis.
 
 > **El orden no es la ausencia de caos, sino su recuerdo resonante.**
