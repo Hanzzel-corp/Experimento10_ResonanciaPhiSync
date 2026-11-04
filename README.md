@@ -7,8 +7,7 @@
 
 ## 📖 Descripción
 Este experimento fusiona el **sistema caótico de Lorenz** con las **frecuencias armónicas de la secuencia de Fibonacci**.  
-La idea es demostrar que el caos no es desorden, sino **una proyección incompleta de un orden superior**,  
-que se revela cuando se introduce una frecuencia autosimilar universal (φ).
+La hipótesis explorada es si una modulación basada en la proporción áurea modifica visualmente ciertas trayectorias del sistema. El experimento no demuestra una frecuencia universal ni un orden físico superior.
 
 ---
 
@@ -34,7 +33,7 @@ que se revela cuando se introduce una frecuencia autosimilar universal (φ).
 
 ## 🧠 Interpretación Filosófica
 > El caos no desaparece: se reorganiza cuando encuentra una frecuencia que resuena con su estructura interna.  
-> Fibonacci actúa como una *frecuencia de coherencia universal*.  
+> La secuencia de Fibonacci se usa como una señal de modulación elegida para este experimento; no se presupone que sea una frecuencia de coherencia universal.  
 > Donde el humano ve desorden, el universo vibra en proporciones doradas.
 
 ---
@@ -64,9 +63,9 @@ El atractor de Lorenz modulado por la secuencia Fibonacci revela una **espiral d
 ---
 
 ## 🧭 Introducción
-El experimento 10·bis demuestra cómo un sistema caótico clásico (Lorenz) puede entrar en **resonancia autoorganizada** cuando se modula mediante la frecuencia áurea φ, generando zonas de coherencia llamadas **φ-Sync**.
+El experimento 10·bis explora numéricamente cómo un sistema caótico clásico (Lorenz) responde a una modulación basada en φ cuando se modula mediante la frecuencia áurea φ, generando zonas de coherencia llamadas **φ-Sync**.
 
-La meta es revelar que **el orden no se impone al caos**, sino que **emerge desde su propia vibración**, cuando la información alcanza su frecuencia natural.
+La meta es revelar que **el orden no se impone al caos**, sino que **emerge desde su propia vibración**, cuando la información alcanza su frecuencia de modulación.
 
 ---
 
@@ -84,7 +83,7 @@ La meta es revelar que **el orden no se impone al caos**, sino que **emerge desd
    \[
    |x - x'| + |y - y'| + |z - z'| < ε
    \]
-   Representan los instantes en que el caos y la resonancia entran en fase.
+   Se etiquetan como instantes en que la diferencia entre las trayectorias cae por debajo del umbral definido; no implican entrelazamiento físico.
 
 ---
 
@@ -92,13 +91,13 @@ La meta es revelar que **el orden no se impone al caos**, sino que **emerge desd
 Durante la simulación, el sistema muestra:
 - Una **estructura helicoidal coherente**, formada cuando la resonancia φ curva el caos hacia sí misma.  
 - Puntos rojos φ-Sync que marcan los momentos de *memoria resonante* del sistema.  
-- Un entrelazamiento persistente entre los flujos azul y dorado, evidenciando una **auto-sincronización sin observador**.
+- Un entrelazamiento persistente entre los flujos azul y dorado, mostrando coincidencias numéricas bajo el criterio de umbral implementado.
 
 | Curvatura | Representación | Significado |
 |------------|----------------|--------------|
 | C₁ | Azul | Ruptura — flujo caótico |
 | C₂ | Dorado | Reorganización resonante |
-| φ-Sync | Rojo | Memoria cuántica / coherencia emergente |
+| φ-Sync | Rojo | Coincidencia según el umbral numérico |
 
 ---
 
@@ -115,13 +114,13 @@ El archivo `experimento10bis_phi_sync_rot360.gif` muestra una rotación 360° de
 - 🟡 **Dorado:** Lorenz×Fibonacci (resonancia φ)  
 - 🔴 **Rojo:** φ-Sync (pulsos de coherencia)  
 
-El movimiento revela una estructura estable emergente: la resonancia mantiene la memoria viva del caos.
+La animación permite inspeccionar visualmente las trayectorias; la estabilidad debe evaluarse con métricas y pruebas adicionales.
 
 ---
 
 ## 🧩 Conclusión
 Este experimento visualiza cómo la información puede **auto-organizarse** dentro de sistemas no lineales cuando vibra en resonancia universal.  
-El flujo Lorenz modulado por φ muestra que **el orden y el caos son reflejos de un mismo principio informacional**.
+El flujo modulado permite comparar dos trayectorias bajo parámetros explícitos. Las interpretaciones sobre información o autoorganización permanecen como hipótesis.
 
 > **El orden no es la ausencia de caos, sino su recuerdo resonante.**
 
@@ -130,3 +129,10 @@ El flujo Lorenz modulado por φ muestra que **el orden y el caos son reflejos de
 **Licencia:** MIT  
 © 2025 — Hanzzel Corp ∑Δ9
 
+---
+
+## Dirección de investigación y autoría
+
+**José Zamora — Investigador principal independiente (Independent Principal Investigator), Hanzzel Corp.**
+
+Este repositorio es un proyecto individual del ecosistema Hanzzel Corp. Su pertenencia al ecosistema no implica integración técnica con NCT ni validación de resultados más allá de la evidencia documentada aquí.
